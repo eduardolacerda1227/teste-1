@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ConstrutoraPRO - Construindo Sonhos</title>
+    <title>Nova Engenharia - Construindo Sonhos</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -12,7 +12,7 @@
     <header class="header">
         <nav class="navbar">
             <div class="container-nav">
-                <div class="logo">ConstrutoraPRO</div>
+                <div class="logo"><img src="assets/logo.png" alt="Logo Engenharia" class="logo-img"></div>
                 <ul class="nav-links">
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#dados">Dados</a></li>
@@ -66,55 +66,15 @@
         </div>
     </section>
 
-    <!-- Seção de Dados e Gráficos -->
-    <section class="dados-graficos" id="dados">
-        <div class="container">
-            <h2>Profissionais de Engenharia no Brasil</h2>
-            <p class="secao-descricao">Distribuição de engenheiros e profissionais de arquitetura registrados no CONFEA/CREA</p>
-            
-            <div class="dados-container">
-                <div class="dados-stats">
-                    <div class="stat-box">
-                        <h3>1.191.219</h3>
-                        <p>Profissionais Ativos</p>
-                    </div>
-                    <div class="stat-box">
-                        <h3>27</h3>
-                        <p>Unidades da Federação</p>
-                    </div>
-                    <div class="stat-box">
-                        <h3>45%</h3>
-                        <p>Profissionais na Região SE</p>
-                    </div>
-                </div>
-
-                <div class="graficos-grid">
-                    <div class="grafico-card">
-                        <h3>Distribuição por Região</h3>
-                        <canvas id="chartRegioes"></canvas>
-                    </div>
-                    <div class="grafico-card">
-                        <h3>Profissionais por Especialidade</h3>
-                        <canvas id="chartEspecialidade"></canvas>
-                    </div>
-                    <div class="grafico-card">
-                        <h3>Top 5 Estados</h3>
-                        <canvas id="chartEstados"></canvas>
-                    </div>
-                    <div class="grafico-card">
-                        <h3>Crescimento Anual</h3>
-                        <canvas id="chartCrescimento"></canvas>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
+    
     <!-- Sobre -->
     <section class="sobre" id="sobre">
         <div class="container">
-            <h2>Sobre a ConstrutoraPRO</h2>
-            <p>Com mais de 10 anos de experiência no mercado, entregamos projetos de qualidade com comprometimento e profissionalismo. Somos especialistas em construção residencial e comercial.</p>
+            <h2>Sobre a Nova Engenharia</h2>
+            <p>A Nova Engenharia é uma empresa que nasceu com o propósito de transformar projetos em realidade com qualidade, responsabilidade e excelência técnica. Fundada em 2015 pelo engenheiro Paulo, a empresa surgiu a partir da visão empreendedora de um profissional determinado a oferecer soluções modernas e eficientes para seus clientes.
+                A empresa atua em obras residenciais, comerciais e reformas em geral, desenvolvendo desde pequenos projetos até construções de maior porte. Cada trabalho realizado reflete a dedicação da equipe, o cuidado com os detalhes e a busca constante por inovação e eficiência.
+                Hoje, a Nova Engenharia se destaca pelo profissionalismo, pela experiência acumulada ao longo dos anos e pelo compromisso em entregar resultados que superam as expectativas, contribuindo para o desenvolvimento e a valorização de cada empreendimento.
+            </p>
             <div class="stats">
                 <div class="stat-item">
                     <h3>150+</h3>
@@ -139,24 +99,21 @@
             <div class="servicos-grid">
                 <div class="servico-card">
                     <div class="servico-icon">🏠</div>
-                    <h3>Casas Residenciais</h3>
-                    <p>Projetos personalizados para sua família com qualidade garantida</p>
+                    <h3>Reformas Condominiais</h3>
+                    <p>Soluções completas para manutenção e modernização de áreas comuns com segurança e eficiência.</p>
                 </div>
                 <div class="servico-card">
                     <div class="servico-icon">🏢</div>
-                    <h3>Edifícios Comerciais</h3>
-                    <p>Estruturas robustas para seu negócio crescer</p>
+                    <h3>Reformas em Fachadas</h3>
+                    <p>Renovação e valorização da fachada com qualidade e segurança.</p>
                 </div>
                 <div class="servico-card">
                     <div class="servico-icon">🔨</div>
-                    <h3>Reformas</h3>
-                    <p>Modernize seu imóvel com nossas soluções</p>
+                    <h3>Manutenção predial</h3>
+                    <p>Serviços preventivos e corretivos para garantir segurança, conservação e bom funcionamento do imóvel.</p>
                 </div>
-                <div class="servico-card">
-                    <div class="servico-icon">📐</div>
-                    <h3>Projetos Personalizados</h3>
-                    <p>Realizamos seu sonho de forma única e especial</p>
-                </div>
+            
+            
             </div>
         </div>
     </section>
@@ -167,22 +124,13 @@
             <h2>Nossas Obras</h2>
             <div class="galeria-grid">
                 <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 1</div>
+                    <div class="galeria-placeholder">Reformas em Fachadas</div>
                 </div>
                 <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 2</div>
+                    <div class="galeria-placeholder">Manutenção Predial</div>
                 </div>
                 <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 3</div>
-                </div>
-                <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 4</div>
-                </div>
-                <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 5</div>
-                </div>
-                <div class="galeria-item">
-                    <div class="galeria-placeholder">Obra 6</div>
+                    <div class="galeria-placeholder">Construção</div>
                 </div>
             </div>
         </div>
@@ -224,19 +172,17 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 ConstrutoraPRO. Todos os direitos reservados.</p>
-            <p>📞 (11) 98765-4321 | 📧 contato@construtorapro.com.br</p>
+            <p>&copy; 2026 Nova Engenharia. Todos os direitos reservados.</p>
+            <p>📞 (61) 98412-0485 | 📧 paulo.bezzerra@gmail.com</p>
         </div>
     </footer>
 
     <!-- Botão Flutuante WhatsApp -->
-    <a href="https://wa.me/5561999743359?text=Olá%20ConstrutoraPRO!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20serviços." 
+    <a href="https://wa.me/5561984120485?text=Olá%20engenheiro%20Paulo!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20serviços." 
        target="_blank" 
        class="whatsapp-button" 
        title="Envie uma mensagem no WhatsApp">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
-            <path d="M30.3139 14.3245C30.174 10.4932 28.5594 6.864 25.8073 4.1948C23.0552 1.52559 19.3784 0.0227244 15.5446 4.10118e-06H15.4722C12.8904 -0.00191309 10.3527 0.668375 8.10857 1.94491C5.86449 3.22145 3.99142 5.06026 2.67367 7.28039C1.35592 9.50053 0.6389 12.0255 0.593155 14.6068C0.547411 17.1882 1.17452 19.737 2.41278 22.0024L1.09794 29.8703C1.0958 29.8865 1.09712 29.9029 1.10182 29.9185C1.10651 29.9341 1.11448 29.9485 1.12518 29.9607C1.13588 29.973 1.14907 29.9828 1.16387 29.9896C1.17867 29.9964 1.19475 29.9999 1.21103 30H1.23365L9.01561 28.269C11.0263 29.2344 13.2282 29.7353 15.4586 29.7346C15.6004 29.7346 15.7421 29.7346 15.8838 29.7346C17.8458 29.6786 19.7773 29.2346 21.5667 28.4282C23.3562 27.6218 24.9682 26.469 26.3098 25.0363C27.6514 23.6036 28.696 21.9194 29.3832 20.0809C30.0704 18.2423 30.3867 16.2859 30.3139 14.3245ZM15.8099 27.1487C15.6923 27.1487 15.5747 27.1487 15.4586 27.1487C13.4874 27.1511 11.5444 26.6795 9.79366 25.7735L9.39559 25.5654L4.11815 26.8124L5.09221 21.4732L4.86604 21.0902C3.78579 19.2484 3.20393 17.157 3.17778 15.0219C3.15163 12.8869 3.68208 10.7819 4.71689 8.91419C5.75171 7.0465 7.25518 5.48059 9.07924 4.37067C10.9033 3.26076 12.985 2.64514 15.1194 2.58444C15.238 2.58444 15.3571 2.58444 15.4767 2.58444C18.6992 2.59399 21.7889 3.86908 24.0802 6.13498C26.3715 8.40087 27.681 11.4762 27.7265 14.6984C27.7719 17.9205 26.5498 21.0316 24.3234 23.3612C22.0969 25.6909 19.0444 27.0527 15.8235 27.1532L15.8099 27.1487Z" fill="currentColor"></path>
-        </svg>
+        <img src="assets/whatsapp.svg" alt="WhatsApp" class="whatsapp-icon">
     </a>
 
     <script src="script.js"></script>

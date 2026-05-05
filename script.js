@@ -141,7 +141,7 @@ function initCharts() {
                         '#3498db',
                         '#2ecc71',
                         '#f39c12',
-                        '#9b59b6'
+                        '#020202'
                     ],
                     borderColor: '#fff',
                     borderWidth: 2
